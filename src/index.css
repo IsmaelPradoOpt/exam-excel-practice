@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #A435F0;
+  --color-primary-hover: #8B2AD4;
+  --color-success: #1CB952;
+  --color-error: #DD1D21;
+  --color-light-bg: #F7F8FA;
+  --color-card-bg: #FFFFFF;
+  --color-text-primary: #1C1D1F;
+  --color-text-secondary: #6A6F73;
+  
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #F7F8FA;
+  color: #1C1D1F;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
